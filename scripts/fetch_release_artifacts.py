@@ -7,6 +7,7 @@ import json
 import os
 import shutil
 import stat
+import subprocess
 import tempfile
 import urllib.request
 import zipfile
@@ -70,9 +71,26 @@ def main():
         archive_path = args.archive
         if archive_path is None:
             archive_path = Path(folder) / "release.zip"
-            request = urllib.request.Request(release["url"], headers={"User-Agent": "GOLEM-reproduce"})
-            with urllib.request.urlopen(request, timeout=60) as response, archive_path.open("wb") as stream:
-                shutil.copyfileobj(response, stream)
+            # System curl uses the platform certificate setup on macOS, where
+            # standalone Python builds can lack their own CA bundle.
+            curl = shutil.which("curl")
+            if curl:
+                subprocess.run(
+                    [curl, "--fail", "--location", "--silent", "--show-error",
+                     "--retry", "2", "--connect-timeout", "30", "--max-time", "300",
+                     "--proto", "=https", "--proto-redir", "=https",
+                     "--output", str(archive_path), "--url", release["url"]],
+                    check=True,
+                )
+            else:
+                request = urllib.request.Request(
+                    release["url"], headers={"User-Agent": "GOLEM-reproduce"}
+                )
+                with (
+                    urllib.request.urlopen(request, timeout=60) as response,
+                    archive_path.open("wb") as stream,
+                ):
+                    shutil.copyfileobj(response, stream)
         count = install_archive(
             archive_path, args.destination, release["sha256"], force=args.force
         )
