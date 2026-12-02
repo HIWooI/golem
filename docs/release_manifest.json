@@ -1,0 +1,12 @@
+{
+  "tag": "v0.1.0-r3",
+  "url": "https://github.com/HIWooI/golem/releases/download/v0.1.0-r3/GOLEM_portfolio_r3_bundle.zip",
+  "sha256": "7814c6e1e57ff9fdb3a2aff3ae8696d18452ce6eb082a693f4258a9d37e6bd4e",
+  "bytes": 86425914,
+  "restore_roots": [
+    "artifacts",
+    "outputs",
+    "output"
+  ],
+  "scope": "r3 exact simulation assets, policies/checkpoints and recorded evidence; fabrication and hardware unverified"
+}

@@ -1,0 +1,142 @@
+{
+  "id": "stone_golem_embodiment",
+  "source_model": "artifacts/characters/stone_golem/generation/stone_golem.glb",
+  "wall_m": 0.0012,
+  "clearance_m": 0.0015,
+  "foot_bottom_world_m": 0.014,
+  "density_kg_m3": 1240,
+  "remove_stock_shells": [
+    "top_head_shell",
+    "left_shell",
+    "right_shell",
+    "face_part",
+    "bottom_head_shell"
+  ],
+  "groups": [
+    {
+      "name": "rock_head",
+      "parts": [
+        0,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "link": "jaw_soft",
+      "size_xyz_m": [
+        0.2,
+        0.16,
+        0.14
+      ],
+      "center_world_m": [
+        0.05,
+        0,
+        0.278
+      ]
+    },
+    {
+      "name": "rock_torso",
+      "parts": [
+        1,
+        11,
+        12
+      ],
+      "link": "trunk_base",
+      "size_xyz_m": [
+        0.12,
+        0.13,
+        0.102
+      ],
+      "center_world_m": [
+        -0.005,
+        0,
+        0.14
+      ]
+    },
+    {
+      "name": "rock_left_foot",
+      "parts": [
+        3
+      ],
+      "link": "ankle_left",
+      "size_xyz_m": [
+        0.088,
+        0.064,
+        0.05
+      ],
+      "center_world_m": [
+        0.01,
+        0.044,
+        0.03
+      ]
+    },
+    {
+      "name": "rock_right_foot",
+      "parts": [
+        2
+      ],
+      "link": "ankle_right",
+      "size_xyz_m": [
+        0.088,
+        0.064,
+        0.05
+      ],
+      "center_world_m": [
+        0.01,
+        -0.044,
+        0.03
+      ]
+    },
+    {
+      "name": "rock_left_shin",
+      "parts": [
+        7
+      ],
+      "link": "leg",
+      "size_xyz_m": [
+        0.056,
+        0.05,
+        0.032
+      ],
+      "center_world_m": [
+        -0.009,
+        0.047,
+        0.078
+      ]
+    },
+    {
+      "name": "rock_right_shin",
+      "parts": [
+        8
+      ],
+      "link": "leg_2",
+      "size_xyz_m": [
+        0.056,
+        0.05,
+        0.032
+      ],
+      "center_world_m": [
+        -0.009,
+        -0.047,
+        0.078
+      ]
+    }
+  ],
+  "operating_offsets_rad": {
+    "left_hip_yaw": 0.2,
+    "right_hip_yaw": 0.2,
+    "left_hip_roll": 0.12,
+    "right_hip_roll": 0.12,
+    "left_hip_pitch": 0.3,
+    "right_hip_pitch": 0.3,
+    "left_knee": 0.45,
+    "right_knee": 0.45,
+    "left_ankle": 0.3,
+    "right_ankle": 0.3,
+    "neck_pitch": 0.2,
+    "head_pitch": 0.2,
+    "head_yaw": 0.35,
+    "head_roll": 0.15
+  }
+}

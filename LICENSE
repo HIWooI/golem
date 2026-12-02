@@ -1,0 +1,16 @@
+GOLEM original code — license not selected
+
+No general license is currently granted for the original GOLEM source code,
+documentation, or other original material. Public availability is not a grant
+of a license to use, modify, or redistribute that original material beyond
+rights provided by applicable law and the hosting platform's terms.
+
+This notice does not replace or restrict licenses already granted by third
+parties. Third-party code, robot descriptions, policy weights, model assets,
+and adaptations of licensed material retain the applicable terms described
+in THIRD_PARTY_NOTICES.md and LICENSE-MODELS.md.
+
+In particular, the retained/converted Microduck 3D model material and its
+adaptations are subject to CC BY-NC-SA 4.0. Microduck software, MJCF descriptions
+and official policy material are subject to Apache-2.0 as identified in the
+notices. This repository does not claim ownership of those upstream works.

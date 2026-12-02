@@ -1,0 +1,35 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.tripo/
+.agents/
+.codex/
+.aws/
+.ssh/
+.venv/
+.venv-bam/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+tmp/
+output/
+GPU_SSH_AUTH.md
+GOLEM_PROJECT_PLAN.md
+TRIPO_GENERATION_PLAN.md
+S4_EVALUATION_REPORT.md
+scripts/remote_bootstrap.sh
+scripts/isaac_microduck.py
+:memory:.ses
+
+# Reproducible upstream checkouts; commits are pinned in third_party/LOCKS.md.
+third_party/microduck/
+third_party/microduck_rl/
+third_party/bam/
+
+# Generated and downloaded artifacts.
+artifacts/**
+!artifacts/.gitkeep
+outputs/**
+!outputs/.gitkeep

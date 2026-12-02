@@ -1,0 +1,210 @@
+{
+  "id": "stone_golem_clearance_r2",
+  "source_model": "artifacts/characters/stone_golem/generation/stone_golem.glb",
+  "wall_m": 0.0012,
+  "clearance_m": 0.0015,
+  "foot_bottom_world_m": 0.014,
+  "density_kg_m3": 1240,
+  "remove_stock_shells": [
+    "top_head_shell",
+    "left_shell",
+    "right_shell",
+    "face_part",
+    "bottom_head_shell"
+  ],
+  "groups": [
+    {
+      "name": "rock_head",
+      "parts": [
+        0,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "link": "jaw_soft",
+      "size_xyz_m": [
+        0.2,
+        0.16,
+        0.14
+      ],
+      "center_world_m": [
+        0.05,
+        0,
+        0.278
+      ]
+    },
+    {
+      "name": "rock_torso",
+      "parts": [
+        1,
+        11,
+        12
+      ],
+      "link": "trunk_base",
+      "size_xyz_m": [
+        0.12,
+        0.13,
+        0.102
+      ],
+      "center_world_m": [
+        -0.005,
+        0,
+        0.14
+      ]
+    },
+    {
+      "name": "rock_left_foot",
+      "parts": [
+        3
+      ],
+      "link": "ankle_left",
+      "size_xyz_m": [
+        0.088,
+        0.064,
+        0.05
+      ],
+      "center_world_m": [
+        0.01,
+        0.044,
+        0.03
+      ]
+    },
+    {
+      "name": "rock_right_foot",
+      "parts": [
+        2
+      ],
+      "link": "ankle_right",
+      "size_xyz_m": [
+        0.088,
+        0.064,
+        0.05
+      ],
+      "center_world_m": [
+        0.01,
+        -0.044,
+        0.03
+      ]
+    },
+    {
+      "name": "rock_left_shin",
+      "parts": [
+        7
+      ],
+      "link": "leg",
+      "size_xyz_m": [
+        0.056,
+        0.05,
+        0.032
+      ],
+      "center_world_m": [
+        -0.009,
+        0.047,
+        0.078
+      ]
+    },
+    {
+      "name": "rock_right_shin",
+      "parts": [
+        8
+      ],
+      "link": "leg_2",
+      "size_xyz_m": [
+        0.056,
+        0.05,
+        0.032
+      ],
+      "center_world_m": [
+        -0.009,
+        -0.047,
+        0.078
+      ]
+    }
+  ],
+  "operating_offsets_rad": {
+    "left_hip_yaw": 0.2,
+    "right_hip_yaw": 0.2,
+    "left_hip_roll": 0.12,
+    "right_hip_roll": 0.12,
+    "left_hip_pitch": 0.3,
+    "right_hip_pitch": 0.3,
+    "left_knee": 0.45,
+    "right_knee": 0.45,
+    "left_ankle": 0.3,
+    "right_ankle": 0.3,
+    "neck_pitch": 0.2,
+    "head_pitch": 0.2,
+    "head_yaw": 0.35,
+    "head_roll": 0.15
+  },
+  "local_relief_boxes": [
+    {
+      "part": "rock_torso_1",
+      "center_m": [
+        0.033883065902586613,
+        -0.02230317575679199,
+        -0.015735335744531412
+      ],
+      "size_m": [
+        0.0042144539225018735,
+        0.01033561454277589,
+        0.0067654778201216
+      ],
+      "margin_around_measured_overlap_m": 0.0015,
+      "source_audit": "outputs/20261202_revision/exact_before_512.json",
+      "source_audit_sha256": "0c92333b19021d3d9bbadb3dd79d9a12e55a54abf19ef6044389bb30c3e0ed6c"
+    },
+    {
+      "part": "rock_head_0",
+      "center_m": [
+        -0.019780937036124963,
+        0.029808074797410898,
+        -0.018106880590977696
+      ],
+      "size_m": [
+        0.005666555951531982,
+        0.005587559660711214,
+        0.008150175891118853
+      ],
+      "margin_around_measured_overlap_m": 0.002,
+      "source_audit": "outputs/20261202_revision/selected_gpu_dev_exact512.json",
+      "source_audit_sha256": "64fd1ac2ea1317c7d3820ad66bfde65aa98ae4463facbe24850161dadbf42850"
+    },
+    {
+      "part": "rock_torso_1",
+      "center_m": [
+        0.008277073032830953,
+        -0.05106756946055674,
+        -0.0009369634112837144
+      ],
+      "size_m": [
+        0.007849269560857118,
+        0.00951014075851584,
+        0.006593773690512334
+      ],
+      "margin_around_measured_overlap_m": 0.003,
+      "source_audit": "outputs/20261202_revision/r2_final/exact_residuals.json",
+      "source_audit_sha256": "2b1f6ce11ade0fcfbb402225f38e21cb73eafc833b568777ce7daa3b3231a7bc"
+    },
+    {
+      "part": "rock_head_0",
+      "center_m": [
+        -0.019767173002161006,
+        0.029135545070794626,
+        -0.0138906878116433
+      ],
+      "size_m": [
+        0.006528893556570457,
+        0.006242500207478668,
+        0.006282210358440073
+      ],
+      "margin_around_measured_overlap_m": 0.003,
+      "source_audit": "outputs/20261202_revision/r2_final/exact_residuals.json",
+      "source_audit_sha256": "2b1f6ce11ade0fcfbb402225f38e21cb73eafc833b568777ce7daa3b3231a7bc"
+    }
+  ],
+  "revision": "r3",
+  "identity_note": "The inherited XML model label is retained to preserve hashes of the trained and evaluated assets. The r3 revision is defined by this configuration, local reliefs, and recorded asset SHA-256."
+}

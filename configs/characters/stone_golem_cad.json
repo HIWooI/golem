@@ -1,0 +1,11 @@
+{
+  "id": "stone_golem_cad",
+  "source_model": "artifacts/characters/stone_golem/generation/stone_golem.glb",
+  "density_kg_m3": 1240.0,
+  "max_relief_m": 0.0006,
+  "shells": [
+    {"cad_mesh": "top_head_shell", "source_part": "tripo_part_0", "axis": 2, "sign": 1, "protected_below_m": 0.031},
+    {"cad_mesh": "right_shell", "source_part": "tripo_part_1", "axis": 0, "sign": -1, "protected_below_m": 0.029},
+    {"cad_mesh": "left_shell", "source_part": "tripo_part_1", "axis": 0, "sign": 1, "protected_below_m": 0.029}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "space_bot",
+  "display_name": "Space Bot",
+  "source": "procedural_placeholder",
+  "parts": [
+    {
+      "name": "torso_shell",
+      "link": "trunk_base",
+      "shape": "box",
+      "size_m": [0.052, 0.043, 0.048],
+      "pos_m": [-0.004, 0.0, 0.004],
+      "mass_kg": 0.044,
+      "rgba": [0.75, 0.78, 0.82, 1.0]
+    },
+    {
+      "name": "helmet_shell",
+      "link": "jaw_soft",
+      "shape": "ellipsoid",
+      "size_m": [0.054, 0.057, 0.052],
+      "pos_m": [0.0, 0.0, 0.002],
+      "mass_kg": 0.041,
+      "rgba": [0.86, 0.88, 0.92, 1.0]
+    }
+  ]
+}
+

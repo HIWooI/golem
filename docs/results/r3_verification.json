@@ -1,0 +1,189 @@
+{
+  "version": "r3",
+  "date": "2026-12-02",
+  "cpu": {
+    "original": {
+      "passes": 0,
+      "stability": 20,
+      "seeds": [
+        5000,
+        5019
+      ],
+      "rmse": {
+        "x_m_s": 0.08202416201968125,
+        "y_m_s": 0.0008431042551868665,
+        "yaw_rad_s": 0.3119792466157545
+      },
+      "stock_relative_gate": null,
+      "forward": 0.00029444888030792627,
+      "turn_left": 0.004666124352477923,
+      "turn_right": -0.009964233942890212
+    },
+    "calibrated": {
+      "passes": 20,
+      "stability": 20,
+      "seeds": [
+        5000,
+        5019
+      ],
+      "rmse": {
+        "x_m_s": 0.036958282779000616,
+        "y_m_s": 0.09351408876578261,
+        "yaw_rad_s": 0.5597674992727818
+      },
+      "stock_relative_gate": false,
+      "forward": 0.1282428948275477,
+      "turn_left": 0.25243755965581804,
+      "turn_right": -0.4985576755015354
+    },
+    "trained": {
+      "passes": 20,
+      "stability": 20,
+      "seeds": [
+        5000,
+        5019
+      ],
+      "rmse": {
+        "x_m_s": 0.03752001166083578,
+        "y_m_s": 0.08938781589246364,
+        "yaw_rad_s": 0.5790445198349149
+      },
+      "stock_relative_gate": false,
+      "forward": 0.14922683623080876,
+      "turn_left": 0.22153821356808834,
+      "turn_right": -0.607647443332734
+    },
+    "replication_calibrated": {
+      "passes": 20,
+      "stability": 20,
+      "seeds": [
+        9000,
+        9019
+      ],
+      "rmse": {
+        "x_m_s": 0.0370738862860445,
+        "y_m_s": 0.09352916234027878,
+        "yaw_rad_s": 0.5586296189085378
+      },
+      "stock_relative_gate": null,
+      "forward": 0.12766886086096682,
+      "turn_left": 0.24688831761370209,
+      "turn_right": -0.5037449935231613
+    },
+    "replication_trained": {
+      "passes": 20,
+      "stability": 20,
+      "seeds": [
+        9000,
+        9019
+      ],
+      "rmse": {
+        "x_m_s": 0.03748487464768383,
+        "y_m_s": 0.08934758819988528,
+        "yaw_rad_s": 0.5775467251356337
+      },
+      "stock_relative_gate": null,
+      "forward": 0.1492332267234995,
+      "turn_left": 0.21979479138804062,
+      "turn_right": -0.6042261976954377
+    }
+  },
+  "gpu_auxiliary": {
+    "trained": {
+      "passes": 20,
+      "stability": 20,
+      "seed": 20261205,
+      "forward_m_s": 0.19249822199344635,
+      "left_rad_s": 0.43599524796009065,
+      "right_rad_s": -0.4533867686986923
+    },
+    "calibrated": {
+      "passes": 20,
+      "stability": 20,
+      "seed": 20261205,
+      "forward_m_s": 0.1861211970448494,
+      "left_rad_s": 0.32385640442371366,
+      "right_rad_s": -0.454691943526268
+    }
+  },
+  "cad_audits": {
+    "exact_cpu_750": {
+      "poses": 750,
+      "success_count": 750,
+      "maximum_observed_overlap_mm3": 0.0,
+      "threshold_mm3": 1e-06
+    },
+    "exact_gpu_1024": {
+      "poses": 1024,
+      "success_count": 1024,
+      "maximum_observed_overlap_mm3": 0.0,
+      "threshold_mm3": 1e-06
+    },
+    "repaired_pairs_all_gpu": {
+      "poses": 15000,
+      "success_count": 15000,
+      "maximum_observed_overlap_mm3": 0.0,
+      "threshold_mm3": 1e-06
+    },
+    "r3_prior_gpu_exact1024": {
+      "poses": 1024,
+      "success_count": 1024,
+      "maximum_observed_overlap_mm3": 0.0,
+      "threshold_mm3": 1e-06
+    },
+    "r3_independent_poses": {
+      "poses": 257,
+      "success_count": 257,
+      "maximum_observed_overlap_mm3": 0.0,
+      "threshold_mm3": 1e-06
+    }
+  },
+  "training": {
+    "asset": "assets/golem_simulation_r3/robot.xml",
+    "teacher": "outputs/20261202_revision/r3_smoke/policy.onnx",
+    "teacher_sha256": "604c85515b7643c4702b235e7b952e9fd9ee48b487fd56123c6f6b6d28cdc15b",
+    "checkpoint": "None",
+    "teacher_parity_max_error": 8.940696716308594e-07,
+    "num_envs": 256,
+    "requested_iterations": 50,
+    "start_iteration": 0,
+    "seed": 42,
+    "profile": "startstop",
+    "exploration_std_override": 0.02,
+    "configured_learning_rate": 3e-06,
+    "desired_kl": 0.001,
+    "training_source_sha256": "d889c7135e0d4f0d2832e9cb4a855dbb7ebd29d3f16b5ef309ae6f400a6acd69",
+    "unassisted_start_stop_fraction": 0.5,
+    "training_pushes_enabled": false,
+    "asset_sha256": "fcb04d118e229ab2f38bcca3eb1fdebc4999c71b1717e0f15a45d0fd19e44d78",
+    "actor_obs_dim": 61,
+    "dt": 0.005,
+    "decimation": 4,
+    "engine": "MuJoCo Warp / official Microduck BAM M6 / mjlab PPO",
+    "actor_normalizer_frozen": true,
+    "fabrication_verified": false,
+    "completed_iterations": 49,
+    "completed_updates": 50,
+    "environment_transitions": 307200,
+    "common_step_counter": 1200,
+    "export_max_error": 7.748603820800781e-07,
+    "completed": true
+  },
+  "checkpoint_verification": {
+    "checkpoint": "outputs/20261202_revision/r3_adapt_50/final.pt",
+    "iteration": 49,
+    "checkpoint_sha256": "75fb18ac948977a0b62611599306fd67ca7f5591516b44e32b43ac1230d0afac",
+    "onnx_sha256": "dc543e9b578da8e732d930585c5b738bdf55f0d9444e5425828df66491c17d39",
+    "official_export_weights_and_normalizer_verified": true,
+    "env_state": {
+      "common_step_counter": 1200
+    }
+  },
+  "nominal_flat_ground_motion_and_stability_passed": true,
+  "full_G1_complete": false,
+  "fabrication_ready": false,
+  "hardware_verified": false,
+  "calibration_effect_separate_from_RL": true,
+  "all_joint_limits_verified": false,
+  "externally_submitted": false
+}

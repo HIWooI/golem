@@ -1,0 +1,26 @@
+{
+  "id": "stone_golem",
+  "display_name": "Stone Golem",
+  "source": "procedural_placeholder",
+  "parts": [
+    {
+      "name": "torso_shell",
+      "link": "trunk_base",
+      "shape": "ellipsoid",
+      "size_m": [0.058, 0.047, 0.052],
+      "pos_m": [-0.006, 0.0, 0.002],
+      "mass_kg": 0.050,
+      "rgba": [0.36, 0.38, 0.40, 1.0]
+    },
+    {
+      "name": "head_shell",
+      "link": "jaw_soft",
+      "shape": "ellipsoid",
+      "size_m": [0.050, 0.054, 0.047],
+      "pos_m": [0.0, 0.0, 0.0],
+      "mass_kg": 0.035,
+      "rgba": [0.43, 0.45, 0.46, 1.0]
+    }
+  ]
+}
+
